@@ -1,0 +1,36 @@
+# --- C# / .NET Core ---
+# 忽略編譯後的執行檔 (最重要！)
+bin/
+obj/
+
+# 忽略測試結果報表
+TestResults/
+
+# 忽略使用者個人的設定檔
+*.user
+*.suo
+*.userprefs
+
+# --- Visual Studio & VS Code ---
+# 忽略 VS 的暫存資料夾 (這很大且沒用)
+.vs/
+# 忽略 VS Code 的個人設定 (通常不建議上傳，除非是團隊統一設定)
+.vscode/
+
+# --- Python ---
+# 忽略 Python 編譯出來的 bytecode
+__pycache__/
+*.pyc
+
+# 忽略虛擬環境資料夾 (如果你未來有用的話)
+venv/
+env/
+.env
+
+# --- General / OS ---
+# 忽略 Windows/Mac 的系統縮圖檔
+Thumbs.db
+.DS_Store
+
+# 忽略 Log 檔案 (如果你有把 log 存成檔案)
+*.log

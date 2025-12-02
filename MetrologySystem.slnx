@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="YieldStarSimulator.Tests/YieldStarSimulator.Tests.csproj" />
+  <Project Path="YieldStarSimulator/YieldStarSimulator.csproj" />
+</Solution>
